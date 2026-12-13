@@ -1,1 +1,3 @@
-
+Ada Johnson - Frontend Developer - UI
+Daniel Smith - Backend Developer - APIs
+Grace Williams - Full-Stack Developer - Integration
